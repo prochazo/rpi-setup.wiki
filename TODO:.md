@@ -2,3 +2,4 @@ On this page, I would like to store a bunch of projects that should be nice to u
 
 - [vim-autoformat](https://github.com/vim-autoformat/vim-autoformat)
 - [copilot.vim](https://github.com/github/copilot.vim)
+    - ```sudo apt install nodejs npm``` needs to be installed
