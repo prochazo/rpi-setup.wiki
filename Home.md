@@ -13,6 +13,10 @@ The list of commands I like using but always do not remember...
 
 ### Compare files (diff)
 > ```vimdiff  <file1> <file2>```
+> - dp --- diffput: puts changes under the cursor into the other file making them identical (thus removing the diff).
+> - do --- diffget: (o => obtain). The change under the cursor is replaced by the content of the other file making them identical.
+> - ]c   Jump to the next diff
+> - [c   Jump to the previous diff
 
 ### Working with tabs in tmux
 > - ```:tabdo``` - apply cmd to all tabs
